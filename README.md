@@ -14,6 +14,10 @@ Pokémon The Boondocks is route stop 8 in Pokemon MuseAi Community by Git-FED. N
 
 ![Pokémon The Boondocks cover](assets/cover.svg)
 
+## Gallery
+
+![Pokémon The Boondocks gallery card](assets/gallery.svg)
+
 Patch-only when available. Bring your own clean game copy. No ROM is hosted or included in this repository.
 
 ## Release
